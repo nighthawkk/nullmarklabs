@@ -1,0 +1,200 @@
+/* Nullmark Labs — Dedicated Legal & Support Pages (/privacy, /terms, /refund, /contact) */
+
+.nm-legal {
+  min-height: 100svh;
+  padding-top: calc(var(--nm-nav-height) + clamp(36px, 6vw, 72px));
+  padding-bottom: clamp(64px, 9vw, 120px);
+  position: relative;
+}
+
+.nm-legal-wrap {
+  width: 100%;
+  max-width: var(--nm-container-narrow);
+  margin-inline: auto;
+  padding-inline: var(--nm-gutter);
+}
+
+.nm-legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 12px;
+  margin-bottom: 32px;
+  border-radius: var(--nm-radius-xs);
+  border: 1px solid var(--nm-border);
+  background-color: var(--nm-surface);
+  font-family: var(--nm-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--nm-slate);
+  transition:
+    color var(--dur-micro) var(--ease-ui-out),
+    border-color var(--dur-micro) var(--ease-ui-out),
+    background-color var(--dur-micro) var(--ease-ui-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nm-legal-back:hover {
+    color: var(--nm-ink);
+    border-color: var(--nm-border-strong);
+    background-color: var(--nm-surface-raised);
+  }
+}
+
+.nm-legal-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--nm-border);
+}
+
+.nm-legal-header h1 {
+  font-family: var(--nm-font-display);
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: var(--nm-track-display);
+  color: var(--nm-ink);
+}
+
+.nm-legal-header p {
+  font-size: 1rem;
+  line-height: 1.62;
+  color: var(--nm-slate);
+  max-width: 62ch;
+}
+
+.nm-legal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 4px;
+  font-family: var(--nm-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nm-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.nm-legal-meta strong {
+  color: var(--nm-slate);
+  font-weight: 500;
+}
+
+.nm-legal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 36px;
+}
+
+.nm-legal-body section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nm-legal-body h2 {
+  font-family: var(--nm-font-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: var(--nm-track-title);
+  color: var(--nm-ink);
+}
+
+.nm-legal-body h3 {
+  font-family: var(--nm-font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--nm-accent);
+  margin-top: 6px;
+}
+
+.nm-legal-body p,
+.nm-legal-body li {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--nm-slate);
+  max-width: 68ch;
+}
+
+.nm-legal-body ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+.nm-legal-body li::marker {
+  color: var(--nm-accent);
+}
+
+.nm-legal-body a {
+  color: var(--nm-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--nm-border-hover);
+  text-underline-offset: 3px;
+  transition: color var(--dur-micro) var(--ease-ui-out), text-decoration-color var(--dur-micro) var(--ease-ui-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nm-legal-body a:hover {
+    color: var(--nm-accent);
+    text-decoration-color: var(--nm-accent);
+  }
+}
+
+.nm-legal-body code {
+  padding: 2px 6px;
+  border-radius: var(--nm-radius-xs);
+  border: 1px solid var(--nm-border);
+  background-color: var(--nm-surface);
+  font-size: 0.85em;
+  color: var(--nm-ink);
+}
+
+.nm-legal-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.nm-legal-products > * {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px;
+  border-radius: var(--nm-radius-md);
+  border: 1px solid var(--nm-border);
+  background-color: var(--nm-surface);
+  box-shadow: var(--nm-sheen);
+  transition: border-color var(--dur-micro) var(--ease-ui-out), background-color var(--dur-micro) var(--ease-ui-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nm-legal-products > *:hover {
+    border-color: var(--nm-border-hover);
+    background-color: var(--nm-surface-raised);
+  }
+}
+
+@media (max-width: 640px) {
+  .nm-legal-body p,
+  .nm-legal-body li {
+    font-size: 0.94rem;
+  }
+
+  .nm-legal-products {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="NULLMARK Zero Calibration Reticle — Transparent (Light Ink)">
+  <rect x="251" y="56" width="10" height="48" fill="#F4F5F7" />
+  <rect x="251" y="408" width="10" height="48" fill="#F4F5F7" />
+  <rect x="56" y="251" width="48" height="10" fill="#F4F5F7" />
+  <rect x="408" y="251" width="48" height="10" fill="#F4F5F7" />
+  <circle cx="256" cy="256" r="112" stroke="#F4F5F7" stroke-width="32" />
+  <line x1="132" y1="380" x2="380" y2="132" stroke="#FF4D00" stroke-width="30" stroke-linecap="butt" />
+</svg>

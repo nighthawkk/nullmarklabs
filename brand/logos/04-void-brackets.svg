@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="NULLMARK — Null Void Brackets">
+  <rect width="128" height="128" fill="#090A0D" />
+  <!-- Left bracket [ -->
+  <path d="M51 28H28V100H51V89H39V39H51V28Z" fill="#F4F5F7" />
+  <!-- Right bracket ] -->
+  <path d="M77 28H100V100H77V89H89V39H77V28Z" fill="#F4F5F7" />
+  <!-- 45-degree surgical precision orange bar through empty void -->
+  <line x1="21" y1="107" x2="107" y2="21" stroke="#FF4D00" stroke-width="9" stroke-linecap="butt" />
+</svg>

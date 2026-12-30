@@ -1,0 +1,90 @@
+/* Nullmark Labs — Design Tokens (Obsidian + Precision Orange) */
+
+:root {
+  /* Color palette */
+  --nm-bg: #090A0D;
+  --nm-bg-rgb: 9, 10, 13;
+  --nm-surface: #12141A;
+  --nm-surface-raised: #161922;
+  --nm-surface-deep: #0D0F14;
+
+  --nm-border: #232732;
+  --nm-border-hover: #3A4050;
+  --nm-border-strong: rgba(244, 245, 247, 0.18);
+  --nm-border-accent: rgba(255, 77, 0, 0.5);
+
+  --nm-ink: #F4F5F7;
+  --nm-slate: #8E95A5;
+  --nm-muted: #5C6373;
+  --nm-accent: #FF4D00;
+  --nm-accent-hover: #FF621E;
+  --nm-accent-ink: #090A0D; /* WCAG AA 5.96:1 on #FF4D00 (never white) */
+  --nm-accent-soft: rgba(255, 77, 0, 0.1);
+  --nm-accent-hairline: rgba(255, 77, 0, 0.35);
+
+  /* Tactile surface polish */
+  --nm-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --nm-sheen-strong: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --nm-glass: rgba(9, 10, 13, 0.78);
+  --nm-scrim: rgba(9, 10, 13, 0.74);
+
+  /* Typography */
+  --nm-font-display: 'Syne', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --nm-font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --nm-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --nm-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Tracking */
+  --nm-track-hero: -0.035em;
+  --nm-track-display: -0.025em;
+  --nm-track-title: -0.02em;
+  --nm-track-ui: -0.01em;
+  --nm-track-mono: 0.08em;
+
+  /* Layout & Spacing */
+  --nm-container: 1320px;
+  --nm-container-narrow: 920px;
+  --nm-gutter: clamp(20px, 4vw, 48px);
+  --nm-nav-height: 68px;
+  --nm-section-space: clamp(88px, 11vw, 152px);
+
+  /* Radii (tight industrial precision) */
+  --nm-radius-xs: 3px;
+  --nm-radius-sm: 6px;
+  --nm-radius-md: 10px;
+  --nm-radius-lg: 14px;
+  --nm-radius-pill: 999px;
+
+  /* Z-index stack */
+  --nm-z-canvas: 0;
+  --nm-z-scrim: 1;
+  --nm-z-content: 2;
+  --nm-z-grain: 40;
+  --nm-z-nav: 60;
+  --nm-z-drawer: 80;
+  --nm-z-cursor: 90;
+  --nm-z-preloader: 100;
+
+  /* Canonical motion curves (from docs/motion-research.md) */
+  --ease-ui-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-quart-out: cubic-bezier(0.25, 1, 0.5, 1);
+
+  /* Timing hierarchy */
+  --dur-press: 0.11s;
+  --dur-micro: 0.18s;
+  --dur-hover-sweep: 0.28s;
+  --dur-popover: 0.18s;
+  --dur-drawer-in: 0.42s;
+  --dur-drawer-out: 0.26s;
+  --dur-reveal: 0.78s;
+  --dur-preloader: 0.65s;
+
+  /* Focus ring */
+  --nm-focus-ring: 0 0 0 2px #090A0D, 0 0 0 4px #FF4D00;
+
+  /* Native dark UI hints */
+  color-scheme: dark;
+}

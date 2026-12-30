@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="NULLMARK — Machined Split Block">
+  <rect width="128" height="128" fill="#090A0D" />
+  <!-- Flat architectural hexagon with negative-space N channel carved through center -->
+  <path d="M64 18L104 41V87L64 110L24 87V41L64 18Z" fill="#F4F5F7" />
+  <!-- Negative-space carved N channel -->
+  <path d="M44 98V47L82 81V30H91V85L53 51V103L44 98Z" fill="#090A0D" />
+  <!-- Precision orange lower-right machined bevel facet -->
+  <polygon points="84,81 104,70 104,87 84,98.5" fill="#FF4D00" />
+</svg>

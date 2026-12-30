@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="NULLMARK — Anodized NM Monogram">
+  <rect width="128" height="128" fill="#090A0D" />
+  <!-- Interlocked flat geometric NM monogram -->
+  <path d="M26 98V30H39V68L64 89V98H56L39 83V98H26Z" fill="#F4F5F7" />
+  <path d="M46 30H59L73 48L87 30H100V98H87V51L73 69L59 51V72H46V30Z" fill="#F4F5F7" />
+  <!-- Precision separation notch between N diagonal and M center -->
+  <line x1="39" y1="68" x2="73" y2="96" stroke="#090A0D" stroke-width="3.5" stroke-linecap="square" />
+  <path d="M39 68L73 96" stroke="#F4F5F7" stroke-width="0" />
+  <!-- Clean registration dot -->
+  <rect x="98" y="18" width="12" height="12" fill="#FF4D00" />
+</svg>
