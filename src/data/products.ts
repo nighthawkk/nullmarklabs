@@ -23,7 +23,7 @@ export interface DigitalProduct {
   priceCadence?: string;
   liveUrl: string;
   appPathLabel: string;
-  status: 'LIVE' | 'PWA + DESKTOP' | 'EXTENSION + WEB' | 'PHYSICAL + STL';
+  status: 'LIVE' | 'PWA + DESKTOP' | 'EXTENSION + WEB' | 'MADE TO ORDER';
   architecture: string[];
   highlights: string[];
   tiers: ProductTier[];
@@ -130,38 +130,38 @@ export const DIGITAL_PRODUCTS: DigitalProduct[] = [
     index: '03',
     name: 'LayerLab by Nullmark',
     category: 'Custom 3D-Printed Objects',
-    audience: 'Indian desk-setup builders, Bengaluru startups, cafes & global STL makers',
+    audience: 'Indian desk-setup builders, Bengaluru startups, cafes & studios',
     tagline: 'Original-design backlit desk marquees, weighted nameplates & B2B QR stands.',
     summary:
-      'Physical desk hardware line printed to order on a dual-nozzle Bambu Lab X2D AMS Combo in Bengaluru using Numakers PLA+ and dried PETG-HS. Physical India orders are billed in INR via UPI/Razorpay under Hacked In 60 (GST), with global digital STL packs sold via Gumroad.',
+      'Made-to-order physical desk objects printed in Bengaluru using PLA+ for display pieces and PETG for functional mounts. India orders are billed in INR via prepaid UPI under Hacked In 60 (GST), with digital files coming soon.',
     priceBadge: '₹749–₹2,199',
     priceCadence: 'made to order · India',
     liveUrl: 'https://layers.nullmarklabs.com/',
     appPathLabel: 'layers.nullmarklabs.com/',
-    status: 'PHYSICAL + STL',
+    status: 'MADE TO ORDER',
     architecture: [
-      '100% original support-free CAD engineered for the 235.5x256 mm dual-nozzle X2D envelope',
-      'Pre-batched weighted bodies paired with flush Textured-PEI custom faceplates',
-      'Strictly low-voltage 5V DC USB LED kits on illuminated pieces (zero 230V AC mains wiring)',
-      'Zero-dependency Node 22 storefront with authoritative INR pricing & Resend quote intake',
+      '100% original CAD engineered for clean dual-nozzle FDM printing (build volume up to 256 x 256 x 260 mm)',
+      'Modular bases paired with flush matte custom faceplates in PLA+ and PETG',
+      'Strictly low-voltage 5V DC USB LED lighting on illuminated pieces (zero 230V AC mains wiring)',
+      'Fast static-first Node 22 storefront with authoritative INR pricing & email quote intake',
     ],
     highlights: [
-      '10 original-IP objects: GlowPlate Marquee, SeekBar Buddy, NullBlock, ScanSlab QR & FlexiRoute',
+      '10 original objects: GlowPlate Marquee, SeekBar Buddy, NullBlock, ScanSlab QR & FlexiRoute',
       'B2B GST tax invoices (HSN 39269099 / 9405 / SAC 9988) billed separately under Hacked In 60',
-      'Honest 24-hour human-sliced quotes for custom STL/3MF/STEP files (no fake browser calculators)',
-      'Global STL/3MF digital downloads distributed separately via Gumroad & Cults3D',
+      'Honest 24-hour human-reviewed quotes for custom STL/3MF/STEP files (no fake instant calculators)',
+      'Prepaid UPI payment links issued on order confirmation, with digital files coming soon',
     ],
     tiers: [
-      { label: 'ScanSlab UPI / Wi-Fi QR', price: '₹749', note: 'Glare-free matte dual-color counter stand' },
-      { label: 'NullBlock Desk Nameplate', price: '₹799', note: 'Steel-weighted base + magnetic flush plate' },
-      { label: 'SeekBar Buddy Toy', price: '₹999', note: 'Original Sliding Seekbar IP + 2 mascot tokens' },
-      { label: 'GlowPlate 5V Marquee', price: '₹1,499', note: 'Flush backlit desk sign with 5V USB dimmer' },
-      { label: 'Custom PETG-HS Print', price: '₹8/g floor', note: '₹399 ex-GST MOV + human Bambu Studio quote' },
+      { label: 'ScanSlab UPI / Wi-Fi QR', price: '₹749', note: 'Glare-free matte two-tone counter stand' },
+      { label: 'NullBlock Desk Nameplate', price: '₹799', note: 'Weighted base + modular flush nameplate' },
+      { label: 'SeekBar Buddy Toy', price: '₹999', note: 'Original tactile desk slider + swappable tokens' },
+      { label: 'GlowPlate 5V Marquee', price: '₹1,499', note: 'Flush backlit desk sign with 5V USB power' },
+      { label: 'Custom PETG Print', price: '₹8/g floor', note: '₹399 ex-GST minimum + human-reviewed quote' },
     ],
-    stack: ['Bambu Lab X2D', 'Numakers PLA+ / PETG-HS', 'Fusion 360', 'OpenSCAD', 'Node 22', 'Razorpay / UPI'],
-    metricLabel: 'HARDWARE LINE',
-    metricValue: '10 Original SKUs',
-    accentDetail: 'Physical INR billing via Hacked In 60 (GST) · Global STLs via Gumroad',
+    stack: ['Dual-nozzle FDM', 'PLA+ / PETG', 'Fusion 360', 'OpenSCAD', 'Node 22', 'Prepaid UPI'],
+    metricLabel: 'CATALOGUE',
+    metricValue: '10 Original Objects',
+    accentDetail: 'Physical INR billing via Hacked In 60 (GST) · First batch dispatch dates confirmed on order',
     legal: {
       terms: 'https://layers.nullmarklabs.com/terms',
       privacy: 'https://layers.nullmarklabs.com/privacy',

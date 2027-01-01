@@ -1170,7 +1170,7 @@ function pinStyle(active: boolean): React.CSSProperties {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  03. LayerLab by Nullmark — Dual-Nozzle X2D Hardware Print Specimen        */
+/*  03. LayerLab by Nullmark: Dual-Nozzle FDM Print Preview                   */
 /* -------------------------------------------------------------------------- */
 function LayerLabVisual({ compact }: { compact: boolean }) {
   const swatches = [
@@ -1204,7 +1204,7 @@ function LayerLabVisual({ compact }: { compact: boolean }) {
             color: '#8E95A5',
           }}
         >
-          <span>BAMBU X2D · DUAL-NOZZLE AMS</span>
+          <span>DUAL-NOZZLE FDM · PLA+ & PETG</span>
           <span
             style={{
               color: '#FF4D00',
@@ -1214,7 +1214,7 @@ function LayerLabVisual({ compact }: { compact: boolean }) {
               borderRadius: 3,
             }}
           >
-            BENGALURU LAB
+            BENGALURU
           </span>
         </div>
 
@@ -1229,7 +1229,7 @@ function LayerLabVisual({ compact }: { compact: boolean }) {
           }}
         >
           <div style={{ fontFamily: MONO, fontSize: 9.5, color: '#5C6373', marginBottom: 6 }}>
-            LL-07 GLOWPLATE · FLUSH 5V USB MARQUEE
+            GLOWPLATE · FLUSH 5V USB MARQUEE
           </div>
           <div
             style={{
