@@ -1170,6 +1170,118 @@ function pinStyle(active: boolean): React.CSSProperties {
 }
 
 /* -------------------------------------------------------------------------- */
+/*  03. LayerLab by Nullmark — Dual-Nozzle X2D Hardware Print Specimen        */
+/* -------------------------------------------------------------------------- */
+function LayerLabVisual({ compact }: { compact: boolean }) {
+  const swatches = [
+    { label: 'PLA+ BLACK', hex: '#1A1C21' },
+    { label: 'PLA+ WHITE', hex: '#ECEAE4' },
+    { label: 'PLA+ BLUE', hex: '#1D4ED8' },
+    { label: 'PETG GRAY', hex: '#9CA3AF' },
+  ];
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: compact ? 10 : 14 }}>
+      <div
+        style={{
+          borderRadius: 6,
+          background: '#0D0F14',
+          border: '1px solid #232732',
+          padding: compact ? '12px' : '16px 18px',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            paddingBottom: 10,
+            marginBottom: 12,
+            borderBottom: '1px solid #1C202A',
+            fontFamily: MONO,
+            fontSize: 10,
+            letterSpacing: '0.06em',
+            color: '#8E95A5',
+          }}
+        >
+          <span>BAMBU X2D · DUAL-NOZZLE AMS</span>
+          <span
+            style={{
+              color: '#FF4D00',
+              border: '1px solid rgba(255, 77, 0, 0.35)',
+              background: 'rgba(255, 77, 0, 0.08)',
+              padding: '2px 6px',
+              borderRadius: 3,
+            }}
+          >
+            BENGALURU LAB
+          </span>
+        </div>
+
+        <div
+          style={{
+            borderRadius: 4,
+            background: '#141821',
+            border: '1px solid #232732',
+            padding: '14px 12px',
+            textAlign: 'center',
+            marginBottom: 12,
+          }}
+        >
+          <div style={{ fontFamily: MONO, fontSize: 9.5, color: '#5C6373', marginBottom: 6 }}>
+            LL-07 GLOWPLATE · FLUSH 5V USB MARQUEE
+          </div>
+          <div
+            style={{
+              fontFamily: "'Syne', sans-serif",
+              fontWeight: 800,
+              fontSize: compact ? 18 : 22,
+              letterSpacing: '0.1em',
+              color: '#FFF7E6',
+            }}
+          >
+            NULLMARK
+          </div>
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 6 }}>
+          {swatches.map((s) => (
+            <div
+              key={s.label}
+              style={{
+                border: '1px solid #232732',
+                borderRadius: 4,
+                padding: '6px',
+                background: '#12141A',
+                fontFamily: MONO,
+                fontSize: 8.5,
+                color: '#8E95A5',
+                display: 'flex',
+                alignItems: 'center',
+                gap: 5,
+              }}
+            >
+              <span
+                aria-hidden="true"
+                style={{
+                  width: 9,
+                  height: 9,
+                  borderRadius: '50%',
+                  background: s.hex,
+                  border: '1px solid #3A4050',
+                  flexShrink: 0,
+                }}
+              />
+              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{s.label}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* -------------------------------------------------------------------------- */
 /*  Main Export                                                               */
 /* -------------------------------------------------------------------------- */
 export function ProductStageVisual({ product, compact = false }: ProductStageVisualProps) {
@@ -1180,6 +1292,9 @@ export function ProductStageVisual({ product, compact = false }: ProductStageVis
       break;
     case 'shopshield':
       content = <ShopShieldVisual compact={compact} />;
+      break;
+    case 'layerlab':
+      content = <LayerLabVisual compact={compact} />;
       break;
     case 'cursorflow':
       content = <CursorFlowVisual compact={compact} />;
@@ -1213,7 +1328,7 @@ export function ProductStageVisual({ product, compact = false }: ProductStageVis
               flexShrink: 0,
             }}
           />
-          <span style={{ color: 'var(--nm-slate)' }}>{product.index} / 06</span>
+          <span style={{ color: 'var(--nm-slate)' }}>{product.index} / 07</span>
           <span
             style={{
               color: 'var(--nm-ink)',

@@ -86,8 +86,10 @@ export function BillingTrustSection({ onNavigate }: BillingTrustSectionProps) {
               </h2>
             </div>
             <p className="nm-section-lead" style={{ maxWidth: '46ch', fontSize: '0.98rem' }}>
-              Every commercial product from {STUDIO.name} is sold directly without seat-tax
-              subscriptions, mandatory cloud accounts, or hidden data collection.
+              Software tools from {STUDIO.name} are sold one-time via Paddle Billing without
+              subscriptions. Physical 3D-printed objects from LayerLab by Nullmark are billed
+              separately in INR under Hacked In 60 (GST registered, UPI/Razorpay), with global
+              STL downloads handled via Gumroad.
             </p>
           </div>
 
@@ -98,12 +100,12 @@ export function BillingTrustSection({ onNavigate }: BillingTrustSectionProps) {
                 className="nm-mono"
                 style={{ fontSize: '10px', letterSpacing: '0.1em', color: 'var(--nm-muted)' }}
               >
-                MERCHANT OF RECORD
+                SOFTWARE MERCHANT OF RECORD
               </span>
               <h3>{STUDIO.merchantOfRecord}</h3>
               <p>
-                One-time purchases, global sales tax and VAT compliance, invoicing, and payment
-                receipts processed securely by Paddle.
+                One-time software licenses, global sales tax and VAT compliance, invoicing, and
+                receipts processed securely by Paddle (digital software tools only).
               </p>
             </div>
 

@@ -12,7 +12,7 @@ export interface ProductLegalLinks {
 }
 
 export interface DigitalProduct {
-  id: 'vaultpdf' | 'shopshield' | 'cursorflow' | 'localsop' | 'printpack' | 'bidfast';
+  id: 'vaultpdf' | 'shopshield' | 'layerlab' | 'cursorflow' | 'localsop' | 'printpack' | 'bidfast';
   index: string;
   name: string;
   category: string;
@@ -20,9 +20,10 @@ export interface DigitalProduct {
   tagline: string;
   summary: string;
   priceBadge: string;
+  priceCadence?: string;
   liveUrl: string;
   appPathLabel: string;
-  status: 'LIVE' | 'PWA + DESKTOP' | 'EXTENSION + WEB';
+  status: 'LIVE' | 'PWA + DESKTOP' | 'EXTENSION + WEB' | 'PHYSICAL + STL';
   architecture: string[];
   highlights: string[];
   tiers: ProductTier[];
@@ -125,8 +126,52 @@ export const DIGITAL_PRODUCTS: DigitalProduct[] = [
     },
   },
   {
-    id: 'cursorflow',
+    id: 'layerlab',
     index: '03',
+    name: 'LayerLab by Nullmark',
+    category: 'Custom 3D-Printed Objects',
+    audience: 'Indian desk-setup builders, Bengaluru startups, cafes & global STL makers',
+    tagline: 'Original-design backlit desk marquees, weighted nameplates & B2B QR stands.',
+    summary:
+      'Physical desk hardware line printed to order on a dual-nozzle Bambu Lab X2D AMS Combo in Bengaluru using Numakers PLA+ and dried PETG-HS. Physical India orders are billed in INR via UPI/Razorpay under Hacked In 60 (GST), with global digital STL packs sold via Gumroad.',
+    priceBadge: '₹749–₹2,199',
+    priceCadence: 'made to order · India',
+    liveUrl: 'https://layers.nullmarklabs.com/',
+    appPathLabel: 'layers.nullmarklabs.com/',
+    status: 'PHYSICAL + STL',
+    architecture: [
+      '100% original support-free CAD engineered for the 235.5x256 mm dual-nozzle X2D envelope',
+      'Pre-batched weighted bodies paired with flush Textured-PEI custom faceplates',
+      'Strictly low-voltage 5V DC USB LED kits on illuminated pieces (zero 230V AC mains wiring)',
+      'Zero-dependency Node 22 storefront with authoritative INR pricing & Resend quote intake',
+    ],
+    highlights: [
+      '10 original-IP objects: GlowPlate Marquee, SeekBar Buddy, NullBlock, ScanSlab QR & FlexiRoute',
+      'B2B GST tax invoices (HSN 39269099 / 9405 / SAC 9988) billed separately under Hacked In 60',
+      'Honest 24-hour human-sliced quotes for custom STL/3MF/STEP files (no fake browser calculators)',
+      'Global STL/3MF digital downloads distributed separately via Gumroad & Cults3D',
+    ],
+    tiers: [
+      { label: 'ScanSlab UPI / Wi-Fi QR', price: '₹749', note: 'Glare-free matte dual-color counter stand' },
+      { label: 'NullBlock Desk Nameplate', price: '₹799', note: 'Steel-weighted base + magnetic flush plate' },
+      { label: 'SeekBar Buddy Toy', price: '₹999', note: 'Original Sliding Seekbar IP + 2 mascot tokens' },
+      { label: 'GlowPlate 5V Marquee', price: '₹1,499', note: 'Flush backlit desk sign with 5V USB dimmer' },
+      { label: 'Custom PETG-HS Print', price: '₹8/g floor', note: '₹399 ex-GST MOV + human Bambu Studio quote' },
+    ],
+    stack: ['Bambu Lab X2D', 'Numakers PLA+ / PETG-HS', 'Fusion 360', 'OpenSCAD', 'Node 22', 'Razorpay / UPI'],
+    metricLabel: 'HARDWARE LINE',
+    metricValue: '10 Original SKUs',
+    accentDetail: 'Physical INR billing via Hacked In 60 (GST) · Global STLs via Gumroad',
+    legal: {
+      terms: 'https://layers.nullmarklabs.com/terms',
+      privacy: 'https://layers.nullmarklabs.com/privacy',
+      refund: 'https://layers.nullmarklabs.com/returns',
+      contact: 'https://layers.nullmarklabs.com/contact',
+    },
+  },
+  {
+    id: 'cursorflow',
+    index: '04',
     name: 'CursorFlow',
     category: 'Screen Recording & Motion',
     audience: 'Product engineers, indie makers & demo creators',
@@ -163,7 +208,7 @@ export const DIGITAL_PRODUCTS: DigitalProduct[] = [
   },
   {
     id: 'localsop',
-    index: '04',
+    index: '05',
     name: 'LocalSOP',
     category: 'Operations & QA Documentation',
     audience: 'Ops teams, QA engineers, agencies & security-conscious orgs',
@@ -200,7 +245,7 @@ export const DIGITAL_PRODUCTS: DigitalProduct[] = [
   },
   {
     id: 'printpack',
-    index: '05',
+    index: '06',
     name: 'PrintPack',
     category: 'Digital Art Production',
     audience: 'Etsy printable wall-art sellers & illustrators',
@@ -237,7 +282,7 @@ export const DIGITAL_PRODUCTS: DigitalProduct[] = [
   },
   {
     id: 'bidfast',
-    index: '06',
+    index: '07',
     name: 'BidFast',
     category: 'Field Trades Operations',
     audience: 'Solo US handymen, lawn, cleaning, painting & repair pros',

@@ -151,7 +151,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
 
 export const HERO_TELEMETRY = {
   specStrip: [
-    { label: 'COMMERCIAL TOOLS', value: '06 LIVE' },
+    { label: 'COMMERCIAL PRODUCTS', value: '07 LIVE' },
     { label: 'ORIGINAL PUBLIC REPOS', value: '14' },
     { label: 'LICENSE MODEL', value: 'ONE-TIME' },
     { label: 'WORKSPACE STORAGE', value: 'INDEXEDDB' },

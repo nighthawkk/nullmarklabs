@@ -156,15 +156,15 @@ export function ProductsShowcase() {
       <div className="nm-products-inner">
         {/* Section Header */}
         <div className="nm-section-head">
-          <span className="nm-section-eyebrow">01 — Commercial Software</span>
+          <span className="nm-section-eyebrow">01 — Commercial Products &amp; Print Lab</span>
           <h2 id="nm-products-heading" className="nm-section-title">
-            Six local-first tools.{' '}
+            Local-first software &amp; physical desk objects.{' '}
             <span className="nm-serif-accent nm-heading-serif">Zero subscriptions.</span>
           </h2>
           <p className="nm-section-lead">
-            Every product runs sensitive workloads directly in your browser or desktop runtime —
-            backed by one-time licensing, verifiable local processing, and a 30-day money-back
-            guarantee.
+            Six local-first commercial software tools with one-time licensing, plus LayerLab by
+            Nullmark — our Bengaluru custom 3D-printing line for original desk hardware and
+            global STL files.
           </p>
         </div>
 
@@ -214,6 +214,7 @@ export function ProductsShowcase() {
           <div className="nm-products-list">
             {DIGITAL_PRODUCTS.map((p) => {
               const isActive = p.id === activeId;
+              const totalCount = String(DIGITAL_PRODUCTS.length).padStart(2, '0');
               return (
                 <article
                   key={p.id}
@@ -223,7 +224,7 @@ export function ProductsShowcase() {
                 >
                   {/* Meta Header */}
                   <div className="nm-product-meta">
-                    <span className="nm-dossier-index">{p.index} / 06</span>
+                    <span className="nm-dossier-index">{p.index} / {totalCount}</span>
                     <span className="nm-product-status">{p.status}</span>
                     <span className="nm-product-category">{p.category}</span>
                   </div>
@@ -258,7 +259,7 @@ export function ProductsShowcase() {
                   {/* Audience & Price Line */}
                   <div className="nm-product-pricing">
                     <span className="nm-product-price-badge">
-                      {p.priceBadge} · one-time
+                      {p.priceBadge} · {p.priceCadence ?? 'one-time'}
                     </span>
                     <span className="nm-product-audience">{p.audience}</span>
                   </div>
@@ -328,7 +329,7 @@ export function ProductsShowcase() {
                   <span>LIVE SPECIMEN · {activeProduct.name.toUpperCase()}</span>
                 </span>
                 <span className="nm-products-stage-count">
-                  {activeProduct.index} / 06
+                  {activeProduct.index} / {String(DIGITAL_PRODUCTS.length).padStart(2, '0')}
                 </span>
               </div>
               <div className="nm-products-stage-track">
